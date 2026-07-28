@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#4338ca"/>
+    </linearGradient>
+  </defs>
+  <!-- Background Circle -->
+  <circle cx="100" cy="100" r="96" fill="url(#bgGrad)" stroke="#6366f1" stroke-width="4"/>
+  <!-- Speaking Soundwave Aura -->
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#818cf8" stroke-width="3" opacity="0.8">
+    <animate attributeName="r" values="85;95;85" dur="0.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="0.8s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Head -->
+  <circle cx="100" cy="80" r="35" fill="url(#avatarGrad)"/>
+  <!-- Eyes with lively look -->
+  <circle cx="88" cy="74" r="4" fill="#ffffff"/>
+  <circle cx="112" cy="74" r="4" fill="#ffffff"/>
+  <!-- Headset -->
+  <path d="M 60 85 A 42 42 0 0 1 140 85" fill="none" stroke="#a5b4fc" stroke-width="6" stroke-linecap="round"/>
+  <rect x="54" y="75" width="10" height="20" rx="4" fill="#818cf8"/>
+  <rect x="136" y="75" width="10" height="20" rx="4" fill="#818cf8"/>
+  <path d="M 60 85 Q 50 110 75 110" fill="none" stroke="#a5b4fc" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="77" cy="110" r="5" fill="#ef4444">
+    <animate attributeName="fill" values="#ef4444;#22c55e;#ef4444" dur="1s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Animated Speaking Mouth -->
+  <ellipse cx="100" cy="95" rx="8" ry="6" fill="#1e1b4b">
+    <animate attributeName="ry" values="3;9;3;7;3" dur="0.6s" repeatCount="indefinite"/>
+  </ellipse>
+  <!-- Body/Shoulders -->
+  <path d="M 45 165 C 45 125, 155 125, 155 165 Z" fill="url(#avatarGrad)"/>
+</svg>
